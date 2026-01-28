@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Colors - RGB Channels for Tailwind Opacity Support */
+    --background: 255 255 255; /* #ffffff */
+    --surface: 243 244 246; /* #f3f4f6 (gray-100) */
+    --surface-hover: 229 231 235; /* #e5e7eb (gray-200) */
+
+    --foreground: 17 24 39; /* #111827 (gray-900) */
+    --muted-foreground: 107 114 128; /* #6b7280 (gray-500) */
+
+    /* Adjusted Primary for Light Mode visibility while keeping the "Dev Green" vibe */
+    --primary: 0 180 100; /* Slightly darker green for contrast on white */
+    --secondary: 37 99 235; /* #2563eb (blue-600) */
+    --accent: 225 29 72; /* #e11d48 (rose-600) */
+
+    /* Typography */
+    --font-heading: "Plus Jakarta Sans", sans-serif;
+    --font-body: "Inter", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased selection:bg-primary/20 min-h-screen;
+    background-color: rgb(var(--background));
+    color: rgb(var(--foreground));
+  }
+}
+
+.animate-blink {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
