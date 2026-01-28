@@ -1,4 +1,4 @@
-import { Github, ExternalLink, Folder, ArrowRight } from "lucide-react";
+import { Github, Folder, ArrowRight } from "lucide-react";
 
 const ProjectCard = ({
   title,
