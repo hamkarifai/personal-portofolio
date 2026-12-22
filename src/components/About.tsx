@@ -18,8 +18,8 @@ export const About = () => {
               {/* Photo Placeholder */}
               <div className="overflow-hidden relative mb-6 w-full rounded-2xl border h-[400px] md:h-[600px] bg-muted-foreground/5 border-muted-foreground/10 group">
                 <img
-                  src="../public/Jas_Semi_Formal.jpeg"
-                  alt=""
+                  src="/Jas_Semi_Formal.jpeg"
+                  alt="Muhammad Hamka Rifa'i"
                   className="absolute inset-0 -mt-4 bg-gradient-to-tr to-transparent transition-opacity duration-500 md:-mt-6 from-primary/5"
                 />
                 {/* Corner Accents */}
