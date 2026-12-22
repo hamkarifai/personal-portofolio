@@ -66,19 +66,11 @@ const ProjectCard = ({
 export const Projects = () => {
   const projects = [
     {
-      title: "LogCam — Face Recognition System",
+      title: "BisaBlanja.com",
       description:
-        "Developed the frontend dashboard for attendance and real-time event monitoring.",
-      tags: ["React", "TypeScript", "Python", "OpenCV"],
-      links: { github: "https://github.com/HSI-Boarding-School/logcam" },
-      color: "bg-gradient-to-br from-purple-500 to-blue-500",
-    },
-    {
-      title: "LMS (Learning Management System)",
-      description:
-        "Built frontend modules for learning features, user management, courses, and dashboard components.",
-      tags: ["React", "Node.js", "Golang", "Tailwind"],
-      links: { github: "https://github.com/HSI-Boarding-School/lms-client" },
+        "Developed mobile interface components, authentication flows, and buyer route shells during internship at Skalar Solutions.",
+      tags: ["React", "TypeScript", "Tailwind", "Linear"],
+      links: { github: "https://github.com/bisablanja-com" },
       color: "bg-gradient-to-br from-emerald-400 to-teal-500",
     },
     {
@@ -88,6 +80,14 @@ export const Projects = () => {
       tags: ["React", "TypeScript", "Golang", "Tailwind"],
       links: { github: "https://github.com/hamkarifai/unlupa-client" },
       color: "bg-gradient-to-br from-orange-400 to-red-500",
+    },
+    {
+      title: "LogCam — Face Recognition System",
+      description:
+        "Developed the frontend dashboard for attendance and real-time event monitoring.",
+      tags: ["React", "TypeScript", "Python", "OpenCV"],
+      links: { github: "https://github.com/HSI-Boarding-School/logcam" },
+      color: "bg-gradient-to-br from-purple-500 to-blue-500",
     },
   ];
 
